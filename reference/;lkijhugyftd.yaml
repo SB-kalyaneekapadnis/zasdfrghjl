@@ -4,6 +4,7 @@ x-stoplight:
 info:
   title: ;lkijhugyftd
   version: '1.0'
+  description: ',kjhgfcd'
 servers:
   - url: 'http://localhost:3000'
 paths:
